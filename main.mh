@@ -1,0 +1,38 @@
+import std.print as print;
+
+# if (false) {}
+
+var global_var : i64;
+const global_const : i64 = 3;
+
+func oneline(a : i64, b : i64 = 0):i64{return 0;}
+func onearg(a : i64):i64{return 0;}
+func empty() : void {}
+
+# realise main func
+func main() : i64 {
+	var a : i64 = 5;
+	var aptr:i64ptr;
+	aptr.store(a);
+	var b : i64 = aptr.real + 8; # inline comment
+	for i in (5) {
+		# Test for loop
+		aptr.real += 1;
+		aptr.real += just();
+	}
+	
+	while (true) {
+		print('in while');
+	}
+	
+	print('end function');
+	return 0;
+}
+
+func just() : i64 {
+	if (true) {
+		return 5;
+	}
+	else {return 4;}
+}
+
