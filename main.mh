@@ -25,6 +25,9 @@ func main() : i64 {
 		print('in while');
 	}
 	
+	var s : bool = true;
+	s = 2 == 1;
+	
 	print('end function');
 	return 0;
 }
